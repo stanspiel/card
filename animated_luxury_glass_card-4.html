@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luxury Glass Card</title>
+<style>
+body{margin:0;height:100vh;display:flex;justify-content:center;align-items:center;
+background:linear-gradient(-45deg,#0f0f0f,#1a1a1a,#111827,#0f172a);
+background-size:400% 400%;animation:bg 12s ease infinite;font-family:Arial,sans-serif;}
+@keyframes bg{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.card{width:380px;padding:30px;border-radius:28px;background:rgba(255,255,255,.08);
+backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.15);
+position:relative;overflow:hidden;animation:pulse 2s infinite;}
+.card:before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;
+background:linear-gradient(45deg,transparent,rgba(255,215,0,.25),transparent);
+animation:shine 5s linear infinite;}
+@keyframes shine{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 30px rgba(255,215,0,.2)}50%{box-shadow:0 0 60px rgba(255,215,0,.6)}}
+.content{position:relative;z-index:2;color:white}
+.logo{text-align:center;font-size:42px}
+.name{text-align:center;color:gold;font-size:30px;font-weight:bold}
+.role{text-align:center;letter-spacing:3px}
+.line{height:1px;background:rgba(255,215,0,.4);margin:18px 0}
+.info{margin:10px 0}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="content">
+<div class="logo">✦</div>
+<div class="name">Stanley Spielberg</div>
+<div class="role">CEO & FOUNDER</div>
+<div class="line"></div>
+<div class="info">🏢 Digispark</div>
+<div class="info">📞 9003059870</div>
+<div class="info">📧 hi@gmail.com</div>
+<div class="info">📍 Karungal</div>
+</div>
+</div>
+</body>
+</html>
